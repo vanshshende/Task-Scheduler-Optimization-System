@@ -1,0 +1,14 @@
+[
+    {
+        "resource_id": 1,
+        "name": "Developer",
+        "capacity": 8,
+        "skill_level": 9
+    },
+    {
+        "resource_id": 2,
+        "name": "Tester",
+        "capacity": 6,
+        "skill_level": 7
+    }
+]

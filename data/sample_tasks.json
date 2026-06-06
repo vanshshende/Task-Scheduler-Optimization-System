@@ -1,0 +1,26 @@
+[
+    {
+        "task_id": 1,
+        "name": "Database Design",
+        "deadline": 5,
+        "duration": 2,
+        "priority": 9,
+        "profit": 100
+    },
+    {
+        "task_id": 2,
+        "name": "Testing",
+        "deadline": 2,
+        "duration": 1,
+        "priority": 5,
+        "profit": 50
+    },
+    {
+        "task_id": 3,
+        "name": "API Development",
+        "deadline": 4,
+        "duration": 2,
+        "priority": 8,
+        "profit": 120
+    }
+]
